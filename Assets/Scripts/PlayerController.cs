@@ -147,7 +147,7 @@ public class PlayerController : MonoBehaviour
         //_rb.MovePosition(targetPosition);
         */
         yield return new WaitForSeconds(dashingTime);
-        _rb.velocity = Vector3.zero;
+        _rb.linearVelocity = Vector3.zero;
         _rb.useGravity = true;
         isDashing = false;
         yield return new WaitForSeconds(dashingCooldown);
